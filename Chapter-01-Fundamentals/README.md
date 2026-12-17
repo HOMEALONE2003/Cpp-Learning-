@@ -43,7 +43,4 @@ Each section is organized into the following components:
 This section will contain questions, interesting observations, and additional topics that I encounter while studying this chapter.
 
 ## 6. Further Reading and References
-
-
-## 6. Further Reading and References
-Books, documentation, academic resources, and other references used throughout this chapter will be documented here.
+As I progress through this chapter, I will add relevant books, documentation, academic resources, and other references to this section.
