@@ -8,7 +8,7 @@ It explores how C++ source code is written, translated, and executed by a comput
 
 ## 2. Learning Objectives
 
-By the end of this section, I aim to:
+By the end of this section, we aim to:
 
 - Understand what C++ is and where it is used.
 - Understand the difference between source code and machine code.
@@ -17,8 +17,8 @@ By the end of this section, I aim to:
 - Become familiar with the basic structure of a C++ program.
 
 ## 3. Topics
-
-1. Introduction to C++
+0. Introduction to computer systems and data hierarchy 
+1. Introduction to C++ and some other programming languages 
 2. Source Code and Machine Code
 3. Compilers and the Compilation Process
 4. Structure of a C++ Program
