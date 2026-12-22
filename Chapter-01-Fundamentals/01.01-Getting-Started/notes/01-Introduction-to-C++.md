@@ -39,3 +39,14 @@ Another fascinating aspect of C++ is its ability to grow with the programmer. Wh
 In other words,C++ is a language that can take you from your very first lines of code to the engineering challenges of the professional software industry. 
 
 That is what makes C++ such a powerful tool in the hands of a skilled developer.
+
+**Hint 1.1 — What Is the Purpose of Programming?**
+
+Maybe some of you should take a moment to think about this: Why do we program? What is the actual purpose of programming?
+
+At its core, programming is about giving computers instructions to perform tasks, process information, solve problems, and ultimately interact with the world around them.
+
+But here's something interesting: every program, no matter how simple or complicated, eventually runs on physical hardware. Behind the software we use every day, there are processors, memory units, and countless electronic components working together.
+
+For now, that's all you need to know. Be patient! As we move forward, we'll gradually uncover what happens behind the scenes. Trust me, some really fascinating things are coming! :) 
+
