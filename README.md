@@ -52,7 +52,7 @@ Each section may contain:
 - examples/ — Practical code examples.
 - exercises/ — Programming exercises.
 
-## My Learning Philosophy
+## My Learning Philosophy & Goal 
 
 I aim to understand the concepts rather than
 simply memorize code.
