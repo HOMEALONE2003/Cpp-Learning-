@@ -48,7 +48,7 @@ Each chapter is divided into numbered sections.
 Each section may contain:
 
 - README.md — explanations & defentions.
-- notes/ - what you should read. 
+- notes/ — what you should read. 
 - examples/ — Practical code examples.
 - exercises/ — Programming exercises.
 
