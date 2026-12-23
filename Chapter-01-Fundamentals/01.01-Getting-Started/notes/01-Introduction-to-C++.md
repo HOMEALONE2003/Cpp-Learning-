@@ -60,5 +60,8 @@ Think of it as a way of representing real-world concepts in software. Each objec
 
 This approach helps developers design, maintain, and expand complex software systems more effectively.
 
+So in another hand OOP provides a structured approach to designing complex software systems by dividing them into smaller, logically connected components. This makes software easier to understand, maintain, extend, and reuse.
+
+its good to know, C++ supports OOP alongside other programming paradigms, making it a multi-paradigm programming language.
 
 
