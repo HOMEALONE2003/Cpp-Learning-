@@ -37,7 +37,7 @@ in C++ programming and problem-solving.
 
 | Chapter | Title                            | Status      |
 |---------|----------------------------------|-------------|
-| 01      | Fundamentals and General Concepts| In Progress |
+| 01      | Fundamentals                     | In Progress |
 | 02      | Coming Soon                      | Not Started |
 | 03      | Coming Soon                      | Not Started |
 
