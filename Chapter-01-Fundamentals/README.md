@@ -28,7 +28,6 @@ By the end of this chapter, I aim to:
 | 01.03 | Problem Solving and Computational Thinking | Planned |
 | 01.04 | Algorithms, Pseudocode and Flowcharts | Planned |
 | 01.05 | Introduction to Software Development Tools | Planned |
------------------------------------------------------------------
 | 01.06 | Philosophy of Programming | Planned |  ( further more programing! ) 
 ------------------------------------------------------------------------------
 
