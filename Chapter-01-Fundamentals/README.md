@@ -23,8 +23,8 @@ By the end of this chapter, I aim to:
 
 | Section | Topic | Status |
 |:-----:|-----------------|:-----------:|
-| 01.01 | Getting Started | Not Started |
-| 01.02 | Variables and Data Types | Planned |
+| 01.01 | Getting Started |  Started & Working on it |
+| 01.02 | Essential Knowledge | Started & Working on it |
 | 01.03 | Operators and Expressions | Planned |
 | 01.04 | Control Flow | Planned |
 | 01.05 | Functions | Planned |
