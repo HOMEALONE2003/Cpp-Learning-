@@ -66,7 +66,9 @@ This section will be used to document additional observations, unanswered questi
 ## 7. Further Reading and References
 
 https://dc.etsu.edu/computer-organization-design-oer/
+
 https://www.open.edu/openlearn/digital-computing/an-introduction-computers-and-computer-systems
+
 https://www.nand2tetris.org/
 
 
