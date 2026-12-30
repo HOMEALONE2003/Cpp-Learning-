@@ -30,6 +30,7 @@ By the end of this chapter, I aim to:
 | 01.05 | Introduction to Software Development Tools | Planned |
 -----------------------------------------------------------------
 | 01.06 | Philosophy of Programming | Planned |  ( further more programing! ) 
+------------------------------------------------------------------------------
 
 ## 4. Learning Approach
 
